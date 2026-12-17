@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Portfolio de Lou Pelillo, cheffe de projet communication, contenus et RP · mode, beauté, luxe.">
+<title>Lou Pelillo · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F5F2ED,#141312);--ink:light-dark(#161616,#F1ECE4);--mute:light-dark(#77716a,#a59e95);--line:light-dark(rgba(22,22,22,.18),rgba(241,236,228,.18));--card:light-dark(#ebe5dc,#201e1c);--wal:#3b2a20;--wal2:#2a1d16;--cream:#f2e8da}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.h{font-family:Archivo,"Helvetica Neue",sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.01em;margin:0}
+.it{font-family:"Bodoni Moda",Didot,Georgia,serif;font-style:italic;font-weight:400}
+.lab{font-size:13px;color:var(--mute);margin:0 0 10px}
+.lab b{color:var(--ink);font-weight:600}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px);max-width:none}
+nav .me{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:20px;letter-spacing:.01em;margin-right:auto;text-decoration:none}
+nav .links{display:flex;gap:16px;overflow-x:auto;font-size:14px}
+nav .links a{text-decoration:none;white-space:nowrap;padding:10px 0}
+nav .links a:hover{text-decoration:underline}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(76px,13vw,184px)}
+.hero .it{font-size:clamp(28px,3.6vw,46px);line-height:1.05;margin:16px 0 0}
+.hero p.sub{max-width:52ch;margin:22px 0 0;font-size:17px}
+.hero .frame{position:relative;overflow:hidden;border-radius:4px}
+.hero .frame img{width:100%;animation:drift 18s ease-in-out infinite alternate;transform-origin:60% 40%}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.08) translate(-1.5%,-1%)}}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+/* marquee */
+.marq{overflow:hidden;border-block:1px solid var(--line);padding-block:14px;background:var(--card)}
+.track{display:flex;gap:12px;width:max-content;animation:slide 60s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+.track img{height:clamp(150px,18vw,240px);width:auto;border-radius:3px}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:2px solid var(--ink);padding-top:18px}
+.figs b{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;font-size:clamp(44px,6vw,76px);line-height:.9}
+.figs span{font-size:14px;color:var(--mute)}
+/* sections */
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:clamp(24px,4vw,44px)}
+.sec-head h2{font-size:clamp(48px,7.5vw,104px)}
+.sec-head .it{font-size:clamp(22px,2.6vw,32px);margin:10px 0 0}
+.sec-head p{margin:0;max-width:60ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:1px solid var(--ink);padding-top:14px;margin-top:22px}
+.facts h3{font-size:13px;font-weight:600;margin:0 0 4px}
+.facts p{margin:0;font-size:15px}
+.mosaic{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
+.mosaic figure,.row figure{margin:0}
+.lift{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.lift:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 18px 40px rgba(0,0,0,.16)}
+.mosaic .stack{display:grid;gap:12px}
+.scroller{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-top:12px}
+.scroller figure{flex:none;scroll-snap-align:start;margin:0}
+.scroller img{height:clamp(240px,34vw,460px);width:auto;border-radius:3px}
+.ctrl{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.ctrl button{min-width:44px;min-height:44px;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;font-size:18px;cursor:pointer}
+.ctrl button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+/* lancome */
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.steps{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px;padding:14px 0;border-top:1px solid var(--line)}
+.steps li b{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;font-size:34px;line-height:1}
+.steps li span{display:block;font-weight:600}
+.tf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.tf figure{margin:0;background:var(--card);border-radius:4px;overflow:hidden}
+.tf figcaption{padding:12px 14px 16px;font-size:15px}
+.tf figcaption b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:2px}
+/* stile */
+.stile{background:var(--wal);color:var(--cream)}
+.stile .lab,.stile .cap{color:#cdb9a3}.stile .lab b{color:var(--cream)}
+.stile .facts{border-color:var(--cream)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr) minmax(0,1.1fr);gap:clamp(12px,2.4vw,32px);align-items:center;margin-top:10px}
+.phone{background:#111;border-radius:clamp(22px,3vw,40px);padding:clamp(6px,.8vw,10px);box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 1.5px #3a3a3a;position:relative}
+.phone .scr{border-radius:clamp(16px,2.3vw,31px);overflow:hidden;position:relative;background:#f4efe7}
+.phone .scr img{width:100%;height:auto}
+.phone .cyc img{position:absolute;inset:0;opacity:0;animation:fade 18s infinite}
+.phone .cyc img:first-child{position:relative}
+.phone .cyc img:nth-child(1){animation-delay:0s}.phone .cyc img:nth-child(2){animation-delay:3s}.phone .cyc img:nth-child(3){animation-delay:6s}.phone .cyc img:nth-child(4){animation-delay:9s}.phone .cyc img:nth-child(5){animation-delay:12s}.phone .cyc img:nth-child(6){animation-delay:15s}
+@keyframes fade{0%{opacity:0}3%{opacity:1}16.6%{opacity:1}20%{opacity:0}100%{opacity:0}}
+.float1{animation:float 7s ease-in-out infinite}.float2{animation:float 8s ease-in-out -2s infinite}.float3{animation:float 6.5s ease-in-out -4s infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+.vid{border-radius:6px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.vid video{width:100%;height:auto}
+/* robbi */
+.robbi .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.robbi .grid img{border-radius:4px;width:100%}
+.big{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;font-size:clamp(52px,7vw,96px);line-height:.9}
+/* sergio */
+.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.row img{width:100%;border-radius:3px}
+.row figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,4vw,56px);align-items:center}
+.contact h2{font-size:clamp(64px,10vw,140px)}
+.cv{list-style:none;margin:24px 0 0;padding:0}
+.cv li{display:grid;grid-template-columns:76px minmax(0,1fr) minmax(0,1.2fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.cv li span:first-child{color:var(--mute)}
+.cv li b{font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+@supports (animation-timeline:view()){
+  .reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+@media(max-width:860px){
+  .hero,.sec-head,.split,.contact{grid-template-columns:minmax(0,1fr)}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mosaic{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mosaic>figure:first-child{grid-column:1/-1}
+  .stage{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tf,.facts{grid-template-columns:minmax(0,1fr)}
+  .robbi .grid,.row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cv li{grid-template-columns:64px minmax(0,1fr)}.cv li span:last-child{grid-column:2}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.phone .cyc img{opacity:0}.phone .cyc img:first-child{opacity:1}}
+
+/* chapitres */
+.chap{border-top:1px solid var(--line)}
+.chaphead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,4vw,56px);align-items:end;padding-bottom:clamp(20px,3vw,34px);margin-bottom:clamp(24px,4vw,44px);border-bottom:2px solid currentColor}
+.chaphead .yr{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;font-size:clamp(22px,2.4vw,30px);line-height:1;opacity:.75}
+.chaphead .co{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:clamp(44px,7vw,96px);line-height:.86;margin:8px 0 0}
+.chaphead .role{font-family:"Bodoni Moda",Didot,Georgia,serif;font-style:italic;font-size:clamp(20px,2.4vw,30px);line-height:1.1;margin:10px 0 0}
+.chaphead p{margin:0;max-width:60ch}
+.mini{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) minmax(0,1.4fr);gap:16px;align-items:baseline;padding-block:22px}
+.mini .yr{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;font-size:24px}
+.mini b{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:clamp(26px,3vw,36px);line-height:.95}
+.mini span{display:block;font-style:italic;font-family:"Bodoni Moda",Georgia,serif;font-size:19px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);border-top:2px solid var(--ink);margin-top:14px;padding-top:18px}
+.duo h3{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:clamp(26px,3vw,40px);line-height:.95;margin:0 0 10px}
+.duo p{margin:0 0 10px;max-width:60ch}
+@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+.part{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:clamp(18px,2vw,22px);letter-spacing:.02em;display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;margin:0}
+.part span{font-family:Inter,sans-serif;font-weight:400;text-transform:none;font-size:14px;color:var(--mute);letter-spacing:0}
+.tl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.tl a{display:block;text-decoration:none;padding:14px 12px 16px 0;border-right:1px solid var(--line)}
+.tl a:last-child{border-right:0}
+.tl a b{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;font-size:clamp(18px,2vw,24px)}
+.tl a span{display:block;font-size:13px;line-height:1.35}
+.tl a i{display:block;font-style:normal;font-size:12px;color:var(--mute);margin-top:2px}
+.tl a:hover b{text-decoration:underline}
+.c-gal{background:#efe5df;color:#1d1714}
+.c-gal .lab,.c-gal .cap{color:#7d6a60}.c-gal .facts{border-color:#1d1714}
+.c-rob{background:#0f1a2a;color:#eef2f6}
+.c-rob .cap,.c-rob .lab{color:#9fb0c3}.c-rob .big{color:#22e08a}
+.c-ey{background:#121212;color:#f2f2f2}
+.c-ey .cap,.c-ey .lab{color:#a8a8a8}.c-ey .facts{border-color:#f2f2f2}
+.c-lan{background:#f4e3e5;color:#2b1b1e}
+.c-lan .cap,.c-lan .lab{color:#8a6a70}.c-lan .tf figure{background:#fff7f8}
+.ey{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(16px,3vw,40px);align-items:start}
+.ey .side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px;margin-top:20px}
+.ey img{width:100%;border-radius:3px}
+.ey .figs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px;border-top:1px solid currentColor;padding-top:14px}
+.ey .figs3 b{display:block;font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;font-size:clamp(34px,4.5vw,56px);line-height:.9}
+.ey .figs3 span{font-size:13px;opacity:.75}
+@media(max-width:860px){.chaphead,.ey{grid-template-columns:minmax(0,1fr)}.mini{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.tl a{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="me" href="#top">Lou Pelillo</a><div class="links"><a href="#savoir">Ce que je fais</a><a href="#galerie">Galerie</a><a href="#robbi">ROBBI</a><a href="#ey">EY Fabernovel</a><a href="#lancome">Lancôme</a><a href="#perso">Projets perso</a><a href="#contact">Contact</a></div></div></nav>
+<header class="band" id="top"><div class="wrap hero">
+  <div>
+    <p class="lab rise">Portfolio 2026 · Paris · mode, beauté, luxe</p>
+    <h1 class="h rise d1">Lou<br>Pelillo</h1>
+    <p class="it rise d2">cheffe de projet communication, contenus &amp; RP</p>
+    <p class="sub rise d3">Je mène des projets de marque de A à Z : du brief au plateau, de la presse à l'événement, du devis à la livraison. En agence chez Publicis Luxe sur Lancôme International, en startup avec ROBBI, puis dans une galerie parisienne où je suis responsable communication et presse. Aujourd'hui, je veux poser cette expérience dans une équipe de la mode ou de la beauté, et y rester.</p>
+  </div>
+  <figure style="margin:0" class="rise d2"><div class="frame"><img src="p24_x31.jpg" alt="Une femme assise dans un grand cadre doré vide, face à un tableau"></div><figcaption class="cap">Shooting · Galerie Hélène Bailly Marcilhac</figcaption></figure>
+</div></header>
+
+<div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="band"><div class="wrap figs">
+  <div><b data-n="7000" data-s=" +">7 000 +</b><span>contacts pour la newsletter hebdomadaire</span></div>
+  <div><b data-n="40" data-s=" % +">40 % +</b><span>d'ouverture</span></div>
+  <div><b data-n="30" data-s=" +">30 +</b><span>marchés pour les campagnes Lancôme</span></div>
+  <div><b>C2</b><span>anglais (IELTS) · cursus de master en anglais</span></div>
+</div></section>
+
+<section class="band" id="savoir" style="padding-block:clamp(24px,3vw,40px) 0"><div class="wrap">
+  <p class="part">Ce que je fais <span>deux métiers, un même fil</span></p>
+  <div class="duo">
+    <div><h3>Gestion de projet &amp; production</h3><p>Briefs aux équipes créatives, plannings, validations avec la marque, shootings et packshots, déclinaisons pour plus de 30 marchés. Devis, choix des prestataires et suivi de budgets, jusqu'à plusieurs centaines de milliers d'euros pour l'ouverture d'un lieu.</p><p class="cap">Publicis Luxe · Lancôme International · Galerie Hélène Bailly Marcilhac · EY Fabernovel</p></div>
+    <div><h3>RP, événementiel &amp; influence</h3><p>Relations presse et rédaction (The Monégasque, Beaux Arts Magazine), prise de parole LinkedIn, créateurs de contenus choisis et briefés selon la cible et le produit, événements d'ouverture, newsletter hebdomadaire à plus de 7&nbsp;000 contacts.</p><p class="cap">Galerie Hélène Bailly Marcilhac · ROBBI</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-block:clamp(24px,3vw,40px)"><div class="wrap">
+  <p class="part">Parcours <span>du plus récent au plus ancien</span></p>
+  <nav class="tl" aria-label="Parcours">
+    <a href="#galerie"><b>2026</b><span>Galerie Hélène Bailly Marcilhac</span><i>Responsable communication &amp; presse</i></a>
+    <a href="#newme"><b>2025</b><span>The New Me</span><i>Studio Manager</i></a>
+    <a href="#robbi"><b>2024</b><span>ROBBI</span><i>Cofondatrice · 2024–2025</i></a>
+    <a href="#ey"><b>2023</b><span>EY Fabernovel</span><i>Stratégie digitale · stage</i></a>
+    <a href="#gl"><b>2022</b><span>Galeries Lafayette</span><i>Conseillère beauté</i></a>
+    <a href="#lancome"><b>2021</b><span>Publicis Luxe · Lancôme</span><i>Cheffe de projet 360 · alternance</i></a>
+    <a href="#wav"><b>2020</b><span>Wavemaker</span><i>Média luxe · alternance</i></a>
+  </nav>
+</div></section>
+<section class="band chap c-gal" id="galerie"><div class="wrap"><div class="chaphead"><div><div class="yr">Fév. 2026 — aujourd’hui</div><h2 class="co">Galerie Hélène Bailly Marcilhac</h2><p class="role">Responsable communication &amp; presse</p></div><p>Une galerie d’art moderne, deux adresses à Paris 8e. J’ai mené l’ouverture du second espace, avenue Matignon, et je pilote les shootings, la presse, l’influence, la newsletter et les réseaux sociaux.</p></div>
+  <div class="sec-head reveal">
+    <div><h2 class="h">Donner vie aux œuvres</h2><p class="it">des shootings loin du white cube</p></div>
+    <div><p>Plutôt que des œuvres photographiées sur fond blanc, j'imagine des shootings à l'ambiance années 70 : des corps, du mouvement, de l'humour. Chaque œuvre devient un personnage et raconte une histoire.</p>
+    <div class="facts"><div><h3>Mon rôle</h3><p>Idée, direction artistique, production, coordination, budgets.</p></div><div><h3>Le plateau</h3><p>Storyboards, props, décor, planning, suivi des retouches.</p></div><div><h3>La diffusion</h3><p>Newsletter, réseaux sociaux, influence, site, presse, foires.</p></div></div></div>
+  </div>
+  <div class="mosaic">
+    <figure class="lift"><img src="p26_x304.jpg" alt="Deux femmes en noir portent une grande œuvre ronde"></figure>
+    <div class="stack"><figure class="lift"><img src="p26_x303.jpg" alt="Backstage du shooting dans la galerie"></figure><figure class="lift"><img src="p27_x314.jpg" alt="Une femme porte un tableau en mouvement"></figure></div>
+    <div class="stack"><figure class="lift"><img src="p26_x306.jpg" alt="Un foulard s'envole au-dessus d'une sculpture et d'un dessin"></figure><figure class="lift"><img src="p27_x316.jpg" alt="Un cadre doré tenu devant un visage, à côté d'un mouton sculpté"></figure></div>
+  </div>
+  <p class="cap">Prise de vue et retouche : photographes professionnels.</p>
+
+  <div class="sec-head reveal" style="margin-top:clamp(40px,6vw,80px)">
+    <div><h2 class="h" style="font-size:clamp(40px,5.5vw,72px)">À chaque œuvre, sa scène</h2></div>
+    <div><p>Miroirs, fragments, lumière en découpe, escalier d'hôtel particulier, céramiques en clair-obscur : des mises en scène pensées pour arrêter le défilement et donner envie de pousser la porte.</p></div>
+  </div>
+  <div class="scroller" id="sc" tabindex="0" aria-label="Mises en scène de la galerie">
+    <figure><img src="p28_x323.jpg" alt="Un tableau entre deux miroirs"></figure>
+    <figure><img src="p28_x324.jpg" alt="Des mains tiennent des fragments autour d'un tableau bleu"></figure>
+    <figure><img src="p28_x325.jpg" alt="Une silhouette floue monte un escalier devant un tableau"></figure>
+    <figure><img src="p36_x445.jpg" alt="Une assiette en céramique dans un faisceau de lumière"></figure>
+    <figure><img src="p36_x443.jpg" alt="Un vase en céramique et son ombre"></figure>
+    <figure><img src="p36_x447.jpg" alt="Une assiette en céramique sur un socle"></figure>
+    <figure><img src="p29_x333.jpg" alt="Simulation de la vitrine de l'avenue Matignon"></figure>
+  </div>
+  <div class="ctrl"><button id="prev" aria-label="Image précédente">←</button><button id="next" aria-label="Image suivante">→</button></div>
+
+  <div class="split reveal" style="margin-top:clamp(40px,6vw,80px)">
+    <div><h2 class="h" style="font-size:clamp(40px,5.5vw,72px)">Une lettre par semaine</h2><p class="it" style="font-size:26px;margin:10px 0 0">et des mots qui ouvrent des portes</p>
+    <p>Chaque semaine, je conçois une newsletter autour d'un artiste ou d'une exposition : l'angle, les textes en français et en anglais, le choix des œuvres et la mise en page. J'écris aussi pour la presse : un article signé dans The Monégasque, la tribune de la fondatrice dans Beaux Arts Magazine, et toute sa prise de parole LinkedIn.</p>
+    <p>J'ai piloté l'ouverture du second espace, avenue Matignon : devis et choix des prestataires, suivi du chantier, coordination des corps de métier, pour un budget de plusieurs centaines de milliers d'euros.</p>
+    <p>Côté influence, je choisis les créateurs selon la cible, le produit, leur ton et leur univers, je co-construis les formats avec eux, puis je négocie les contrats et je tiens le planning et le budget.</p></div>
+    <div class="row" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+      <figure class="lift"><img src="p31_x368.jpg" alt="Newsletter Maurice Denis"></figure>
+      <figure class="lift"><img src="p31_x372.jpg" alt="Newsletter Kees van Dongen"></figure>
+      <figure class="lift"><img src="p30_x346.jpg" alt="Article dans The Monégasque"></figure>
+      <figure class="lift"><img src="p30_x350.jpg" alt="Tribune dans Beaux Arts Magazine"></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="band chap" id="newme" style="padding-block:8px"><div class="wrap mini"><div class="yr">Sept. 2025 — janv. 2026</div><div><b>The New Me</b><span>Studio Manager</span></div><p style="margin:0">Gestion d’un studio de sport et de bien-être à Paris, et relation client au quotidien : accueil, information, fidélisation des membres.</p></div></section>
+<section class="band chap robbi c-rob" id="robbi"><div class="wrap"><div class="chaphead"><div><div class="yr">Janv. 2024 — déc. 2025</div><h2 class="co">ROBBI</h2><p class="role">Cofondatrice · marque, contenus &amp; lancement</p></div><p>Deux ans à construire une app grand public de A à Z, avec un associé. L’activité s’est arrêtée fin 2025 ; j’en garde la polyvalence et le sens du concret.</p></div>
+  <div class="sec-head reveal">
+    <div><h2 class="h">Un sujet complexe, un discours simple</h2></div>
+    <div><p>Une app grand public pour reprendre le contrôle de ses données personnelles et être rémunéré pour la valeur qu'elles créent. Idéation, parcours utilisateur et wireframes, plateforme de marque, identité, copywriting, et tous les contenus de lancement sur Instagram, TikTok et LinkedIn.</p><p class="big" style="margin-top:16px">≈ 1 000</p><p class="cap" style="margin:0">téléchargements organiques au lancement</p></div>
+  </div>
+  <div class="grid">
+    <img class="lift" src="p21_x226.jpg" alt="Affiche ROBBI dans la rue">
+    <img class="lift" src="p21_x227.jpg" alt="Visuel ROBBI : vos données paient vos séances de sport">
+    <img class="lift" src="p21_x228.jpg" alt="Visuel ROBBI : vos données paient vos cours de yoga">
+    <img class="lift" src="p21_x229.jpg" alt="Visuel ROBBI : vos données paient vos afterworks">
+  </div>
+</div></section>
+
+<section class="band chap c-ey" id="ey"><div class="wrap"><div class="chaphead"><div><div class="yr">Juil. 2023 — janv. 2024</div><h2 class="co">EY Fabernovel</h2><p class="role">Junior Digital Transformation Strategist · stage</p></div><p>Un cabinet de conseil en innovation et en transformation numérique. J’y ai notamment travaillé sur « Suivez la flèche ».</p></div>
+  <div class="ey">
+    <figure style="margin:0" class="lift"><img src="p14_x141.jpg" alt="La flèche de la basilique de Saint-Denis sous échafaudage"><figcaption class="cap">© 3D WNS Studio / photo Julie Guiches</figcaption></figure>
+    <div class="reveal">
+      <h2 class="h" style="font-size:clamp(40px,5.5vw,72px)">Suivez la flèche</h2>
+      <p class="it" style="font-size:26px;margin:10px 0 0">« Parrainez une pierre »</p>
+      <p>Réinventer le mécénat pour reconstruire la flèche de la basilique de Saint-Denis : chaque donateur parraine l’une des pierres, dès 15 €. J’étais l’interface avec le client, je coordonnais les équipes et j’ai écrit les textes de la plateforme, du parcours de don et des e-mails.</p>
+      <div class="figs3"><div><b>15 228</b><span>pierres à parrainer</span></div><div><b>dès 15 €</b><span>pour devenir parrain</span></div><div><b>3,5–5 M€</b><span>objectif de collecte du client</span></div></div>
+      <div class="side"><img class="lift" src="p17_x164.jpg" alt="La basilique aujourd’hui et demain"><img class="lift" src="p17_x170.jpg" alt="Article de presse sur le projet"></div>
+      <p class="cap">Le concept « parrainer une pierre » a été repris par la presse et la communication de la ville. Visuels © Fabernovel.</p>
+    </div>
+  </div>
+</div></section>
+<section class="band chap" id="gl" style="padding-block:8px"><div class="wrap mini"><div class="yr">Sept. 2022 — janv. 2023</div><div><b>Galeries Lafayette</b><span>Conseillère beauté</span></div><p style="margin:0">Conseil et expérience client sur les soins : écouter le besoin, recommander, fidéliser.</p></div></section>
+<section class="band chap c-lan" id="lancome"><div class="wrap"><div class="chaphead"><div><div class="yr">Sept. 2021 — sept. 2022</div><h2 class="co">Publicis Luxe · Lancôme</h2><p class="role">Cheffe de projet 360 en alternance</p></div><p>Chez Publicis Luxe, l’agence du groupe dédiée aux maisons de luxe, je travaillais sur Lancôme International : des campagnes nées à Paris, déclinées pour plus de 30 marchés.</p></div>
+  <div class="split">
+    <figure style="margin:0" class="lift"><img src="p9_x95.jpg" alt="Plateau de tournage : coffrets Lancôme suspendus"><figcaption class="cap">Jour de tournage, set packshot · © Lancôme</figcaption></figure>
+    <div class="reveal">
+      
+      <h2 class="h" style="font-size:clamp(48px,7vw,96px)">Du brief au monde entier</h2>
+      <p class="it" style="font-size:26px;margin:10px 0 0">que l'idée arrive intacte au dernier format</p>
+      <ol class="steps">
+        <li><b>1</b><div><span>Le brief</span>Comprendre le produit, la cible et l'objectif, puis le traduire pour les équipes créatives.</div></li>
+        <li><b>2</b><div><span>La création</span>Suivre les pistes, le casting, l'achat d'art et les validations avec la marque.</div></li>
+        <li><b>3</b><div><span>La production</span>Être sur le plateau : shootings, packshots, retouches.</div></li>
+        <li><b>4</b><div><span>Les déclinaisons</span>Adapter les assets pour plus de 30 marchés et chaque canal, contrôler la qualité.</div></li>
+      </ol>
+    </div>
+  </div>
+  <div class="tf">
+    <figure class="lift"><img src="p10_x105.jpg" alt="Coffret Holiday Lancôme"><figcaption><b>Holiday · « Gift the Extraordinary »</b>La même idée, de l'affiche au plus petit coffret.</figcaption></figure>
+    <figure class="lift"><img src="p11_x117.jpg" alt="Rouge à lèvres Lancôme et figurine BE@RBRICK"><figcaption><b>Lancôme × BE@RBRICK</b>Gestion de projet de la collaboration.</figcaption></figure>
+    <figure class="lift"><img src="p12_x122.jpg" alt="Campagne Write Her Future"><figcaption><b>Write Her Future</b>La campagne d'engagement de Lancôme avec CARE.</figcaption></figure>
+  </div>
+  <p class="cap">Visuels © Lancôme · © Medicom Toy</p>
+</div></section>
+
+<section class="band chap" id="wav" style="padding-block:8px"><div class="wrap mini"><div class="yr">Sept. 2020 — sept. 2021</div><div><b>Wavemaker</b><span>Alternance média luxe</span></div><p style="margin:0">Le conseil média de Dior Couture, Guerlain et Bulgari, au sein de l’agence média du groupe WPP.</p></div></section>
+<section class="band" id="perso" style="padding-block:clamp(28px,4vw,56px) 0"><div class="wrap"><p class="part">Projets personnels <span>mon terrain d’expérimentation créative, à côté de mon poste</span></p></div></section>
+<section class="band stile" id="stile"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><p class="lab"><b>Projet personnel</b> · en parallèle de mon poste · lancement à venir</p><h2 class="h">stilē, une app de garde-robe</h2><p class="it">de l'idée à la marque</p></div>
+    <div><p>Une app qui compose ta tenue du matin avec ce que tu as déjà dans ton placard. J'ai pensé le produit et la marque de A à Z.</p>
+    <div class="facts"><div><h3>Mon rôle</h3><p>Idéation, conception du produit et wireframes, plateforme de marque.</p></div><div><h3>La marque</h3><p>Direction artistique, ligne éditoriale « magazine du placard », taste file.</p></div><div><h3>Le social</h3><p>Le profil @hello.stile et un plan social de cinq mois.</p></div></div></div>
+  </div>
+  <div class="stage">
+    <div class="phone float1"><div class="scr"><img src="stile_app_01.jpg" alt="Écran d'accueil de stilē"></div></div>
+    <div class="phone float2"><div class="scr cyc">
+      <img src="stile_app_19.jpg" alt="Écran : ta tenue est prête">
+      <img src="stile_app_34.jpg" alt="Écran : la garde-robe">
+      <img src="stile_app_40.jpg" alt="Écran : fiche d'une pièce">
+      <img src="stile_app_64.jpg" alt="Écran : une pièce sort, une pièce entre">
+      <img src="stile_app_02.jpg" alt="Écran : tes photos restent chez toi">
+      <img src="stile_app_19.jpg" alt="">
+    </div></div>
+    <div class="phone float3"><div class="scr"><img src="stile_app_34.jpg" alt="Écran de la garde-robe"></div></div>
+    <figure style="margin:0"><div class="vid"><video src="armoire.mp4" autoplay muted loop playsinline aria-label="Vidéo de l'armoire stilē"></video></div><figcaption class="cap">Le film de l'armoire · tourné avec un graphiste</figcaption></figure>
+  </div>
+  <p class="cap" style="margin-top:18px">Maquettes de l'app, écrans de travail non publiés. Développement : partenaire technique.</p>
+</div></section>
+
+<section class="band" id="sergio" style="background:var(--card)"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><p class="lab"><b>Studio Sergio</b> · projet personnel en duo avec mon frère César</p><h2 class="h" style="font-size:clamp(40px,5.5vw,72px)">Sans brief, sans filtre</h2><p class="it">des campagnes imaginées, créées avec l'IA</p></div>
+    <div><p>Un studio sans client : nous imaginons des campagnes pour des marques que nous admirons, une idée, une phrase, une image. 11 concepts, 19 visuels. Mon rôle : concept, baseline, direction artistique.</p></div>
+  </div>
+  <div class="row">
+    <figure class="lift"><img src="p37_x456.jpg" alt="Concept Jacquemus"><figcaption>Jacquemus · « We need some space. »</figcaption></figure>
+    <figure class="lift"><img src="p37_x460.jpg" alt="Concept Nike × Repetto"><figcaption>Nike × Repetto · le ballet entre sur le terrain</figcaption></figure>
+    <figure class="lift"><img src="p37_x457.jpg" alt="Concept Gentle Monster"><figcaption>Gentle Monster · « We're not making eye contact. »</figcaption></figure>
+    <figure class="lift"><img src="p37_x459.jpg" alt="Concept Mutti"><figcaption>Mutti · « I make a killer tomato sauce. »</figcaption></figure>
+  </div>
+  <p class="cap">Concepts indépendants, non commandés, non affiliés aux marques · visuels générés par IA.</p>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap contact">
+  <div>
+    <h2 class="h">Contact</h2>
+    <p class="it" style="font-size:28px;margin:12px 0 0">un CDI à Paris, comme cheffe de projet communication, contenus ou RP, dans la mode, la beauté ou le luxe, pour m’installer dans une équipe sur la durée</p>
+    <div class="btns"><a class="btn" href="mailto:loupelillo1@gmail.com">loupelillo1@gmail.com</a><a class="btn o" href="https://www.linkedin.com/in/lou-pelillo/">LinkedIn</a></div>
+    <ul class="cv" id="cv"></ul>
+  </div>
+  <figure style="margin:0" class="lift"><img src="lou_portrait.jpg" alt="Portrait de Lou Pelillo"></figure>
+</div></section>
+<footer class="band" style="padding-block:24px"><div class="wrap">Lou Pelillo · portfolio 2026 · Master 2 Fashion Marketing, Brand Strategies and Design, INSEEC Paris · anglais C2</div></footer>
+
+<script>
+{
+  const pics=['p26_x305','p28_x323','p11_x117','p27_x316','stile_app_19','p36_x445','p8_x87','p27_x314','p21_x227','p28_x325','p37_x456','p26_x306','p10_x105','p36_x447'];
+  const t=document.getElementById('track');
+  const one=pics.map(p=>`<img src="${p}.jpg" alt="">`).join('');
+  t.innerHTML=one+one;
+  const cv=[['2026','Galerie Hélène Bailly Marcilhac','Responsable communication & presse'],['2025–26','The New Me','Studio Manager'],['2024–25','ROBBI','Cofondatrice · marque, contenus & lancement'],['2023–24','EY Fabernovel','Junior Digital Transformation Strategist · stage'],['2022–23','Galeries Lafayette','Conseillère beauté'],['2021–22','Publicis Luxe','Cheffe de projet 360 · alternance · Lancôme International'],['2020–21','Wavemaker','Média luxe · alternance']];
+  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  document.getElementById('cv').innerHTML=cv.map(([a,b,c])=>`<li><span>${a}</span><b>${esc(b)}</b><span>${esc(c)}</span></li>`).join('');
+  const sc=document.getElementById('sc');
+  const step=d=>{const f=[...sc.children];const x=sc.scrollLeft;const i=Math.max(0,f.findIndex(e=>e.offsetLeft-sc.offsetLeft>=x-4));const n=f[Math.min(f.length-1,Math.max(0,i+d))];sc.scrollTo({left:n.offsetLeft-sc.offsetLeft,behavior:'smooth'})};
+  document.getElementById('prev').addEventListener('click',()=>step(-1));
+  document.getElementById('next').addEventListener('click',()=>step(1));
+  sc.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const fmt=n=>n.toLocaleString('fr-FR').replace(/ | /g,' ');
+    document.querySelectorAll('[data-n]').forEach(el=>{const end=+el.dataset.n,p=el.dataset.p||'',s=el.dataset.s||'';const t0=performance.now();const tick=now=>{const k=Math.min(1,(now-t0)/1600);const e=1-(1-k)**3;el.textContent=p+fmt(Math.round(end*e))+s;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)});
+  }
+}
+</script>
+</body>
+</html>
