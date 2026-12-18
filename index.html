@@ -25,9 +25,9 @@ a{color:inherit}
 /* nav */
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px);max-width:none}
-nav .me{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:20px;letter-spacing:.01em;margin-right:auto;text-decoration:none}
+nav .me{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:20px;letter-spacing:.01em;margin-right:auto;text-decoration:none;white-space:nowrap;flex:none}
 nav .links{display:flex;gap:16px;overflow-x:auto;font-size:14px}
-nav .links a{text-decoration:none;white-space:nowrap;padding:10px 0}
+nav .links a{text-decoration:none;white-space:nowrap;padding:10px 0;flex:none}
 nav .links a:hover{text-decoration:underline}
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
@@ -80,6 +80,32 @@ nav .links a:hover{text-decoration:underline}
 .tf figure{margin:0;background:var(--card);border-radius:4px;overflow:hidden}
 .tf figcaption{padding:12px 14px 16px;font-size:15px}
 .tf figcaption b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:2px}
+/* runway rehab */
+.rehab{background:#F4F3F0;color:#161616}
+.rehab .lab{color:#5c5852}.rehab .lab b{color:#161616}.rehab .cap{color:#5c5852}
+.rehab .h{color:#CC1A2E}
+.rehab .facts{border-color:#161616}
+.rr-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,2vw,24px);align-items:end;margin-top:10px}
+.rr-stage figure{margin:0}
+.rr-stage img{width:100%;height:auto;border-radius:3px}
+.rr-stage figcaption{font-size:13px;color:#5c5852;margin-top:8px}
+.rr-stage .phone .scr{background:#000}.rr-stage .phone video{width:100%;height:auto;display:block}
+.rr-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.rr-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #161616;color:#161616;text-decoration:none;font-weight:600;font-size:14px}
+.rr-links a.r{background:#CC1A2E;border-color:#CC1A2E;color:#F4F3F0}
+.rr-links a:focus-visible{outline:2px solid #161616;outline-offset:2px}
+/* le fil rouge */
+.fil{background:#161616;color:#F1ECE4}
+.fil .lab{color:#b9b2a8}.fil .lab b{color:#F1ECE4}
+.fil h2{font-size:clamp(44px,7vw,96px)}
+.fil .duo2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);margin-top:clamp(24px,4vw,40px)}
+.fil .duo2>div{border-top:2px solid #F1ECE4;padding-top:14px}
+.fil .duo2 h3{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:clamp(26px,3vw,36px);line-height:1;margin:0 0 4px}
+.fil .duo2 .it{font-size:22px;margin:0 0 10px;color:#e7b9be}
+.fil .duo2 p{margin:0;max-width:52ch}
+.fil .boucle{margin-top:clamp(24px,4vw,40px);font-size:14px;color:#b9b2a8;letter-spacing:.02em}
+.fil .boucle b{color:#F1ECE4;font-weight:600}
+@media(max-width:860px){.rr-stage{grid-template-columns:repeat(2,minmax(0,1fr))}.fil .duo2{grid-template-columns:minmax(0,1fr)}}
 /* stile */
 .stile{background:var(--wal);color:var(--cream)}
 .stile .lab,.stile .cap{color:#cdb9a3}.stile .lab b{color:var(--cream)}
@@ -306,6 +332,32 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
 
 <section class="band chap" id="wav" style="padding-block:8px"><div class="wrap mini"><div class="yr">Sept. 2020 — sept. 2021</div><div><b>Wavemaker</b><span>Alternance média luxe</span></div><p style="margin:0">Le conseil média de Dior Couture, Guerlain et Bulgari, au sein de l’agence média du groupe WPP.</p></div></section>
 <section class="band" id="perso" style="padding-block:clamp(28px,4vw,56px) 0"><div class="wrap"><p class="part">Projets personnels <span>mon terrain d’expérimentation créative, à côté de mon poste</span></p></div></section>
+<section class="band rehab" id="rehab"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><p class="lab"><b>Projet personnel</b> · depuis décembre 2026 · Instagram et TikTok</p><h2 class="h">runway rehab</h2><p class="it">les archives de défilés, 1985–2005</p></div>
+    <div><p>Un média de mode qui relie chaque jour un défilé d'archive à aujourd'hui : la star qui le porte, la tendance qui revient, et comment le porter maintenant. Je l'ai conçu et je le pilote au quotidien ; la production est accélérée par l'IA.</p>
+    <div class="facts"><div><h3>Mon rôle</h3><p>Concept, ligne éditoriale en anglais, identité visuelle, rubriques et calendrier.</p></div><div><h3>Le système</h3><p>Deux posts par jour, une veille d'actualité chaque matin, un site magazine mis à jour à chaque post.</p></div><div><h3>Le message</h3><p>« don't throw it away. it's coming back. »</p></div></div>
+    <div class="rr-links"><a class="r" href="https://www.instagram.com/runway_rehab/">@runway_rehab</a><a href="https://loupelillo.github.io/runway-rehab/">le site magazine</a></div></div>
+  </div>
+  <div class="rr-stage">
+    <figure><div class="phone float1"><div class="scr"><video src="rr_reel.mp4" autoplay muted loop playsinline aria-label="Reel runway rehab : Chanel, printemps 1994"></video></div></div><figcaption>Reel · Chanel, printemps 1994</figcaption></figure>
+    <figure class="lift"><img src="rr_cover.jpg" alt="Couverture de carrousel : vintage cavalli never left."><figcaption>Carrousel · l'actu du jour</figcaption></figure>
+    <figure class="lift"><img src="rr_then.jpg" alt="Roberto Cavalli, printemps 2002"><figcaption>then · 2002</figcaption></figure>
+    <figure class="lift"><img src="rr_now.jpg" alt="Roberto Cavalli, printemps 2027"><figcaption>now · 2027</figcaption></figure>
+  </div>
+  <p class="cap" style="margin-top:18px">Photos de défilés : Vogue Runway / Condé Nast Archive. Mise en page, textes et montage : runway rehab.</p>
+</div></section>
+
+<section class="band fil" id="fil"><div class="wrap">
+  <p class="lab"><b>Le fil rouge</b> · de mes deux projets personnels</p>
+  <h2 class="h">Rien ne se jette.<br>Tout revient.</h2>
+  <div class="duo2">
+    <div><h3>runway rehab</h3><p class="it">le pourquoi</p><p>La mode est une boucle. Une pièce est ringarde, quelqu'un la porte, elle devient culte, puis partout, puis trop vue. Elle disparaît, et la nostalgie la ramène. Le compte en apporte la preuve chaque jour, archive après archive.</p></div>
+    <div><h3>stilē</h3><p class="it">le comment</p><p>Si tout revient, ce qu'on a gardé a de la valeur. stilē compose la tenue du matin avec ce qu'on a déjà dans son placard. runway rehab convainc qu'il faut garder ; stilē aide à porter ce qu'on a gardé.</p></div>
+  </div>
+  <p class="boucle">La boucle, selon runway rehab : <b>patient zero</b> → <b>first dose</b> → <b>addiction</b> → <b>overdose</b> → <b>rehab</b> → <b>relapse</b>.</p>
+</div></section>
+
 <section class="band stile" id="stile"><div class="wrap">
   <div class="sec-head reveal">
     <div><p class="lab"><b>Projet personnel</b> · en parallèle de mon poste · lancement à venir</p><h2 class="h">stilē, une app de garde-robe</h2><p class="it">de l'idée à la marque</p></div>
